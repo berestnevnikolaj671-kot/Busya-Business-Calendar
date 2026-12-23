@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BusyaCalendar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/busya_bg</item>
+        <item name="android:navigationBarColor">@color/busya_surface</item>
+        <item name="android:windowBackground">@color/busya_bg</item>
+    </style>
+</resources>

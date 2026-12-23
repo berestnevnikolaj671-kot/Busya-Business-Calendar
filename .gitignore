@@ -1,0 +1,21 @@
+# Android / Gradle / Kotlin
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="busya_bg">#070708</color>
+    <color name="busya_surface">#101013</color>
+    <color name="busya_surface_2">#17171C</color>
+    <color name="busya_gold">#D4AF37</color>
+    <color name="busya_gold_light">#F0CF65</color>
+    <color name="busya_ink">#120F05</color>
+    <color name="busya_text">#F6F1E3</color>
+    <color name="busya_text_2">#CBC1A7</color>
+    <color name="busya_text_3">#8F856B</color>
+    <color name="busya_border">#33D4AF37</color>
+    <color name="busya_ok">#2ECC71</color>
+    <color name="busya_warn">#F5B041</color>
+    <color name="busya_danger">#EF5350</color>
+</resources>

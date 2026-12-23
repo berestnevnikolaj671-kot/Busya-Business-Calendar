@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Busya Calendar</string>
+    <string name="widget_name">Busya Calendar — Ближайшие события</string>
+    <string name="widget_desc">Список ближайших событий с быстрым добавлением и защитой приватности</string>
+    <string name="notif_channel_name">Напоминания о событиях</string>
+    <string name="notif_channel_desc">Точные уведомления о встречах и напоминаниях Busya Calendar</string>
+</resources>
