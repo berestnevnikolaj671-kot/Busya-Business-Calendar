@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "org.busya.calendar"
+    namespace = "org.busya.business.calendar"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "org.busya.calendar"
+        applicationId = "org.busya.business.calendar"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

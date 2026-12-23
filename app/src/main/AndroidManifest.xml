@@ -13,9 +13,9 @@
     <application
         android:name=".BusyaApp"
         android:allowBackup="false"
-        android:icon="@drawable/ic_launcher_foreground"
+        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:roundIcon="@drawable/ic_launcher_foreground"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.BusyaCalendar"
         android:usesCleartextTraffic="true">
@@ -37,8 +37,8 @@
             android:enabled="true"
             android:exported="false">
             <intent-filter>
-                <action android:name="org.busya.calendar.ACTION_REMINDER" />
-                <action android:name="org.busya.calendar.ACTION_SNOOZE" />
+                <action android:name="org.busya.business.calendar.ACTION_REMINDER" />
+                <action android:name="org.busya.business.calendar.ACTION_SNOOZE" />
             </intent-filter>
         </receiver>
 
@@ -62,7 +62,7 @@
             android:label="@string/widget_name">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="org.busya.calendar.ACTION_WIDGET_REFRESH" />
+                <action android:name="org.busya.business.calendar.ACTION_WIDGET_REFRESH" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
